@@ -22,11 +22,6 @@ sobre a tabela `produto` do banco `loja_roupas`, usando JDBC e MySQL.
 - Excluir produto (o banco impede a exclusao de produtos com variacoes ligadas,
   e o sistema mostra uma mensagem explicando)
 
-## Validacoes
-
-- Codigo, nome e marca obrigatorios, com tamanho maximo
-- Preco de custo maior ou igual a zero e preco de venda maior que zero
-- Codigo unico (mensagem amigavel se repetido)
 
 ## Estrutura
 
